@@ -585,8 +585,8 @@ msgstr "Ensiaputoiminto valmistui."
 #, python-brace-format
 msgid "{n} volume was skipped."
 msgid_plural "{n} volumes were skipped."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{n} taltio ohitettiin."
+msgstr[1] "{n} taltiota ohitettiin."
 
 #: src/dialogs/firstaid.cpp
 msgid "First Aid"
@@ -1063,7 +1063,7 @@ msgstr "Levykuva…"
 
 #: src/dialogs/restore.cpp
 msgid "Restore"
-msgstr ""
+msgstr "Palauta"
 
 #: src/dialogs/restore.cpp
 #, python-brace-format
@@ -1337,22 +1337,22 @@ msgstr "{size}/s"
 #, python-brace-format
 msgid "About {n} second left"
 msgid_plural "About {n} seconds left"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Noin {n} sekunti jäljellä"
+msgstr[1] "Noin {n} sekuntia jäljellä"
 
 #: src/images/progress.cpp
 #, python-brace-format
 msgid "About {n} minute left"
 msgid_plural "About {n} minutes left"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Noin {n} minuutti jäljellä"
+msgstr[1] "Noin {n} minuuttia jäljellä"
 
 #: src/images/progress.cpp
 #, python-brace-format
 msgid "About {n} hour left"
 msgid_plural "About {n} hours left"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Noin {n} tunti jäljellä"
+msgstr[1] "Noin {n} tuntia jäljellä"
 
 #: src/images/progress.cpp
 #, python-brace-format
@@ -1486,8 +1486,8 @@ msgstr "Levyä ei voi poistaa asemasta."
 #, python-brace-format
 msgid "{n} byte"
 msgid_plural "{n} bytes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{n} tavu"
+msgstr[1] "{n} tavua"
 
 #: src/udisks/properties.cpp
 #, python-brace-format
@@ -2074,15 +2074,15 @@ msgstr "{n} °C"
 #, python-brace-format
 msgid "{n} hour"
 msgid_plural "{n} hours"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{n} tunti"
+msgstr[1] "{n} tuntia"
 
 #: src/udisks/smart.cpp
 #, python-brace-format
 msgid "{n} day"
 msgid_plural "{n} days"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{n} päivä"
+msgstr[1] "{n} päivää"
 
 #: src/udisks/smart.cpp
 #, python-brace-format
@@ -2144,15 +2144,15 @@ msgstr "{n} ms"
 #, python-brace-format
 msgid "{n} sector"
 msgid_plural "{n} sectors"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{n} sektori"
+msgstr[1] "{n} sektoria"
 
 #: src/udisks/smart.cpp
 #, python-brace-format
 msgid "{n} minute"
 msgid_plural "{n} minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{n} minuutti"
+msgstr[1] "{n} minuuttia"
 
 #: src/udisks/smart.cpp
 #, python-brace-format
@@ -2386,7 +2386,7 @@ msgstr "Toiminto on käynnissä."
 
 #: src/views/diskwindow.cpp
 msgid "Quitting now stops it partway, which can leave the disk unusable. Wait until it is done."
-msgstr ""
+msgstr "Lopettaminen nyt pysäyttää toiminnon kesken ja voi tehdä levystä käyttökelvottoman. Odota, kunnes toiminto on valmis."
 
 #: src/views/diskwindow.cpp
 msgid "Keep Running"
