@@ -170,6 +170,24 @@ TEST_F(PartitionTest, DragsABoundary)
     EXPECT_FALSE(enabled(*driver, "partition:apply"));
 }
 
+TEST_F(PartitionTest, TouchResizesOnlyTheDraft)
+{
+    auto driver = open("v:" + sample::kData);
+    ASSERT_TRUE(driver);
+    auto* pie = driver->find<dialogs::PieChart>("partition:pie");
+    ASSERT_TRUE(pie);
+    const auto handle = pie->handlePoint(0);
+    ASSERT_TRUE(handle);
+    const RectF frame = driver->frame("partition:pie");
+    TestInput::touchDown(driver->window(), 1, {frame.x + handle->x, frame.y + handle->y}, 1000);
+    TestInput::touchMotion(driver->window(), 1, {frame.x + 12, frame.y + frame.height / 2}, 1100);
+    TestInput::touchUp(driver->window(), 1, 1150);
+    driver->layout();
+    EXPECT_TRUE(enabled(*driver, "partition:revert"));
+    EXPECT_NE(driver->text("partition:size"), udisks::formatSize(500 * kGB));
+    EXPECT_TRUE(calls().empty());
+}
+
 TEST_F(PartitionTest, StopsAtTheFirstFailure)
 {
     failing = "Resize";

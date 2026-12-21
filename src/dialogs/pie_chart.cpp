@@ -74,6 +74,7 @@ void PieChart::setSelected(std::optional<uint32_t> id)
 void PieChart::setMovableBoundaries(std::vector<size_t> boundaries)
 {
     m_movable = std::move(boundaries);
+    setTouchBehavior(m_movable.empty() ? TouchBehavior::Automatic : TouchBehavior::Drag);
     requestPaint();
 }
 
