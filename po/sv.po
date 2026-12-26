@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: disk-utility\n"
-"Report-Msgid-Bugs-To: https://github.com/cutefishos/disk-utility/issues\n"
+"Report-Msgid-Bugs-To: https://github.com/Morii-OS/mori-disk-utility/issues\n"
 "POT-Creation-Date: 2026-11-21 01:52+0800\n"
 "PO-Revision-Date: 2026-12-03 21:16+0100\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
