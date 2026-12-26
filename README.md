@@ -13,7 +13,8 @@ The disks come from UDisks2, whose own authorization asks for a password
 where one is needed. The volumes and disk of the running system are never
 erased, partitioned, repaired or unmounted.
 
-<img src="screenshots/disk-utility.png" alt="Disk Utility" width="945">
+No screenshot yet. `disk-utility.png` came with the repository from the upstream project, and the volume it lists is named "Cutefish". It is kept as an engineering reference, not as a picture of Mori OS.
+Mori's own captures come once the Mori session boots - see [screenshots/README.md](screenshots/README.md).
 
 ## Dependencies
 
@@ -70,3 +71,7 @@ for how the pieces fit.
 integration, the reusable workflows in
 [`Morii-OS/.github`](https://github.com/Morii-OS/.github), against Mori sources on
 every push and pull request.
+
+**Status.** Mori CI builds it and runs its 301 tests on every push and pull request. Mori publishes no download yet - no APT repository, no signing key of its own, no ISO to install from - so the way to use it is to build it from source.
+
+**Contributing.** [How to send a change](https://github.com/Morii-OS/.github/blob/main/CONTRIBUTING.md) - [build guide](https://github.com/Morii-OS/mori-os/blob/main/docs/building.md) - [where to ask](https://github.com/Morii-OS/.github/blob/main/SUPPORT.md)
